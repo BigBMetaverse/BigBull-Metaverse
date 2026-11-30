@@ -1,0 +1,11 @@
+{
+  "name": "BigBull Metaverse",
+  "symbol": "BIGM",
+  "network": "Sonic",
+  "chain_id": 146,
+  "contract_address": "0xF9B995a92031DE24EC70a1448F65aAAA9e6e65E7",
+  "decimals": 18,
+  "website": "https://www.bigbullmetaverse.com",
+  "explorer_token_url": "https://sonicscan.org/token/0xF9B995a92031DE24EC70a1448F65aAAA9e6e65E7",
+  "metadata_status": "project-supplied metadata; verify contract deployment and token details on this network"
+}
